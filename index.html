@@ -1,0 +1,1944 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>La Maison Apple – Apple neuf & occasions propres</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="La Maison Apple, boutique Apple à Abidjan : iPhone, iPad, MacBook, Apple Watch, AirPods neufs et occasions propres. Vente et livraison, commande facile via WhatsApp.">
+
+  <style>
+    :root{
+      --bg:#f5f5f7;
+      --bg-alt:#ffffff;
+      --primary:#0071e3;
+      --primary-dark:#0052a3;
+      --text:#1d1d1f;
+      --muted:#6e6e73;
+      --border:#d2d2d7;
+      --radius-lg:24px;
+      --radius-md:18px;
+      --shadow-soft:0 18px 40px rgba(0,0,0,.12);
+      --transition:all .2s ease-out;
+    }
+    *{box-sizing:border-box;margin:0;padding:0;}
+    html,body{height:100%;}
+    body{
+      font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Arial,sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.5;
+    }
+    img{max-width:100%;display:block;}
+    a{text-decoration:none;color:inherit;}
+    button,input,textarea{font:inherit;}
+    button{cursor:pointer;border:none;background:none;}
+    :focus-visible{outline:2px solid var(--primary);outline-offset:2px;}
+
+    .container{max-width:1180px;margin:0 auto;padding:0 1.25rem;}
+
+    /* HEADER */
+    header{
+      position:sticky;top:0;z-index:40;
+      backdrop-filter:blur(20px);
+      background:rgba(245,245,247,.92);
+      border-bottom:1px solid rgba(210,210,215,.7);
+    }
+    .header-inner{
+      display:flex;align-items:center;justify-content:space-between;
+      padding:.7rem 0;gap:1rem;
+    }
+    .brand{
+      display:flex;align-items:center;gap:.5rem;
+    }
+    .brand-logo{
+      width:32px;height:32px;border-radius:999px;
+      background:#000;
+      display:flex;align-items:center;justify-content:center;
+      color:#f5f5f7;font-size:1.1rem;
+    }
+    .brand-text-main{font-weight:600;font-size:.95rem;}
+    .brand-text-sub{font-size:.72rem;color:var(--muted);}
+    nav{
+      flex:1;
+      display:flex;justify-content:center;
+    }
+    .nav-links{
+      display:flex;flex-wrap:wrap;gap:.75rem;
+      font-size:.78rem;color:var(--muted);
+    }
+    .nav-links a{
+      padding:.1rem .45rem;border-radius:999px;
+    }
+    .nav-links a:hover{background:rgba(0,0,0,.04);color:var(--text);}
+    .nav-links a.active{color:var(--text);font-weight:500;}
+
+    .nav-actions{
+      display:flex;align-items:center;gap:.4rem;
+    }
+    .icon-btn{
+      width:30px;height:30px;border-radius:999px;
+      border:1px solid rgba(210,210,215,.9);
+      display:flex;align-items:center;justify-content:center;
+      background:#fff;font-size:.9rem;
+    }
+    .btn{
+      border-radius:999px;
+      padding:.35rem .9rem;
+      font-size:.8rem;
+      background:var(--primary);
+      color:#fff;
+      display:inline-flex;align-items:center;gap:.35rem;
+      transition:var(--transition);
+      border:1px solid transparent;
+    }
+    .btn:hover{background:var(--primary-dark);box-shadow:var(--shadow-soft);}
+    .btn-outline{
+      background:transparent;color:var(--text);
+      border:1px solid rgba(210,210,215,.9);
+    }
+    .btn-outline:hover{
+      background:#fff;
+      box-shadow:0 8px 20px rgba(0,0,0,.08);
+    }
+    .btn-sm{
+      padding:.22rem .65rem;font-size:.72rem;border-radius:999px;
+    }
+
+    .cart-badge{
+      position:absolute;top:-4px;right:-4px;
+      min-width:16px;height:16px;border-radius:999px;
+      background:var(--primary);color:#fff;
+      font-size:.7rem;
+      display:flex;align-items:center;justify-content:center;
+      border:1px solid #fff;
+    }
+    .cart-wrapper{position:relative;}
+
+    .search-bar{
+      border-radius:999px;
+      background:#fff;
+      border:1px solid rgba(210,210,215,.9);
+      padding:.22rem .6rem;
+      display:flex;align-items:center;gap:.4rem;
+      margin-bottom:.4rem;
+    }
+    .search-bar input{
+      border:none;outline:none;background:transparent;
+      width:100%;font-size:.8rem;
+    }
+    .search-icon{
+      width:20px;height:20px;border-radius:999px;
+      border:1px solid rgba(210,210,215,.9);
+      display:flex;align-items:center;justify-content:center;
+      font-size:.75rem;color:var(--muted);
+    }
+
+    main{padding:1.1rem 0 3rem;}
+
+    /* HERO */
+    .hero{
+      padding:1.2rem 0 1.6rem;
+      display:grid;grid-template-columns:1.2fr .9fr;gap:1.4rem;
+      align-items:center;
+    }
+    @media(max-width:820px){
+      .hero{grid-template-columns:1fr;}
+    }
+    .hero-title{
+      font-size:2.1rem;line-height:1.1;font-weight:600;margin-bottom:.5rem;
+    }
+    .hero-sub{font-size:.95rem;color:var(--muted);margin-bottom:.8rem;}
+    .hero-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.9rem;font-size:.75rem;}
+    .tag{
+      padding:.18rem .6rem;border-radius:999px;
+      background:#e5e5ea;color:#1d1d1f;
+    }
+    .hero-actions{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.82rem;}
+
+    .hero-card{
+      border-radius:var(--radius-lg);
+      background:radial-gradient(circle at 0 0,#e4eaf8,#f5f5f7);
+      padding:1.1rem 1.2rem;
+      box-shadow:var(--shadow-soft);
+      position:relative;
+      overflow:hidden;
+      min-height:230px;
+      display:flex;flex-direction:column;justify-content:space-between;
+    }
+    .hero-chip{
+      font-size:.75rem;color:var(--muted);
+      display:flex;align-items:center;gap:.3rem;
+    }
+    .hero-chip span.dot{
+      width:7px;height:7px;border-radius:999px;
+      background:#34c759;display:inline-block;
+    }
+    .hero-card-main h2{font-size:1.25rem;margin:.45rem 0 .25rem;}
+    .hero-card-main p{font-size:.82rem;color:var(--muted);max-width:320px;}
+    .hero-image{
+      position:absolute;right:-5%;bottom:-5%;width:52%;max-width:280px;
+      opacity:.96;
+    }
+    .hero-image::before{
+      content:"";
+      position:absolute;inset:10%;
+      background:radial-gradient(circle at 10% 0,#ffffff,#d1d1d6);
+      border-radius:40px;
+      mix-blend-mode:screen;
+      opacity:.5;
+    }
+    .hero-iphone{
+      position:relative;
+      width:100%;aspect-ratio:3/5;
+      border-radius:40px;
+      background:linear-gradient(145deg,#111827,#4b5563);
+      box-shadow:0 26px 60px rgba(0,0,0,.45);
+      overflow:hidden;
+    }
+    .hero-iphone::after{
+      content:"";
+      position:absolute;inset:18%;
+      border-radius:32px;
+      background:radial-gradient(circle at 0 0,#4b5563,#020617);
+      opacity:.7;
+    }
+    .hero-iphone-inner{
+      position:absolute;inset:22px;border-radius:30px;
+      border:2px solid rgba(148,163,184,.9);
+      box-shadow:inset 0 0 0 1px rgba(15,23,42,.9);
+    }
+
+    /* BOUTIQUE */
+    .section-header{
+      display:flex;align-items:flex-end;justify-content:space-between;
+      gap:.5rem;flex-wrap:wrap;margin-bottom:.7rem;
+    }
+    .section-header h2{font-size:1.1rem;}
+    .section-sub{font-size:.8rem;color:var(--muted);}
+
+    .category-chips{
+      display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.6rem;font-size:.78rem;
+    }
+    .category-chips button{
+      padding:.18rem .6rem;border-radius:999px;
+      border:1px solid rgba(210,210,215,.9);
+      background:#fff;color:var(--muted);
+    }
+    .category-chips button.active{
+      background:#000;color:#fff;border-color:#000;
+    }
+
+    .product-grid{
+      display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.9rem;
+    }
+    @media(max-width:1024px){
+      .product-grid{grid-template-columns:repeat(3,minmax(0,1fr));}
+    }
+    @media(max-width:820px){
+      .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+    }
+    @media(max-width:540px){
+      .product-grid{grid-template-columns:repeat(1,minmax(0,1fr));}
+    }
+
+    .product-card{
+      background:var(--bg-alt);
+      border-radius:var(--radius-md);
+      border:1px solid rgba(210,210,215,.9);
+      box-shadow:0 16px 36px rgba(0,0,0,.06);
+      overflow:hidden;
+      display:flex;flex-direction:column;
+      transition:var(--transition);
+    }
+    .product-card:hover{
+      transform:translateY(-4px);
+      box-shadow:var(--shadow-soft);
+    }
+    .product-media{
+      position:relative;
+      padding:1rem .9rem 0;
+    }
+    .product-media-inner{
+      border-radius:22px;
+      background:linear-gradient(145deg,#111827,#4b5563);
+      aspect-ratio:3/4;
+      overflow:hidden;
+      display:flex;align-items:center;justify-content:center;
+    }
+    .product-media-inner img{
+      width:100%;height:100%;object-fit:cover;
+      transition:transform .3s ease-out;
+    }
+    .product-card:hover .product-media-inner img{
+      transform:scale(1.05);
+    }
+    .product-badges{
+      position:absolute;top:.85rem;left:.95rem;
+      display:flex;flex-wrap:wrap;gap:.25rem;
+      font-size:.7rem;
+    }
+    .badge-pill{
+      padding:.12rem .5rem;border-radius:999px;
+      background:#000;color:#fff;
+    }
+    .badge-pill.promo{background:#bf1650;}
+    .badge-pill.new{background:#0071e3;}
+
+    .product-body{
+      padding:.65rem .8rem .8rem;
+      display:flex;flex-direction:column;gap:.25rem;
+      font-size:.8rem;
+    }
+    .product-title{font-weight:600;min-height:2.1em;}
+    .product-sub{font-size:.75rem;color:var(--muted);}
+    .product-price{
+      display:flex;align-items:center;gap:.35rem;
+      margin-top:.2rem;font-weight:600;
+    }
+    .product-price-old{
+      font-size:.72rem;color:var(--muted);
+      text-decoration:line-through;
+    }
+    .product-actions{
+      margin-top:.45rem;
+      display:flex;align-items:center;justify-content:space-between;gap:.3rem;
+    }
+
+    .skeleton{
+      background:linear-gradient(90deg,#e5e5ea,#f5f5f7,#e5e5ea);
+      background-size:200% 100%;
+      animation:skeleton 1.2s infinite;
+    }
+    @keyframes skeleton{
+      0%{background-position:200% 0;}
+      100%{background-position:-200% 0;}
+    }
+
+    .pagination{
+      margin-top:.9rem;
+      display:flex;justify-content:center;gap:.25rem;font-size:.78rem;
+    }
+    .pagination button{
+      padding:.2rem .55rem;border-radius:999px;
+      border:1px solid rgba(210,210,215,.9);
+      background:#fff;
+    }
+    .pagination button.active{
+      background:#000;color:#fff;border-color:#000;
+    }
+
+    /* MODALE PRODUIT */
+    .modal-backdrop{
+      position:fixed;inset:0;
+      background:rgba(0,0,0,.6);
+      display:none;
+      align-items:stretch;
+      justify-content:center;
+      z-index:60;
+    }
+    .modal-backdrop.active{display:flex;}
+    .modal{
+      background:#fff;
+      border-radius:0;
+      width:100%;max-width:1120px;
+      margin:auto;
+      max-height:92vh;height:92vh;
+      box-shadow:0 26px 60px rgba(0,0,0,.5);
+      padding:1rem 1.1rem;
+      display:flex;flex-direction:column;
+    }
+    .modal-header{
+      display:flex;align-items:center;justify-content:space-between;
+      gap:.5rem;margin-bottom:.55rem;
+    }
+    .modal-title{font-weight:600;font-size:1rem;}
+    .modal-close{
+      width:30px;height:30px;border-radius:999px;
+      border:1px solid var(--border);background:#f5f5f7;
+      display:flex;align-items:center;justify-content:center;
+      font-size:.9rem;color:var(--muted);
+    }
+    .modal-body{
+      flex:1;min-height:0;overflow:auto;
+      display:grid;grid-template-columns:1.05fr 1fr;gap:.9rem;
+      font-size:.85rem;
+    }
+    @media(max-width:900px){
+      .modal-body{grid-template-columns:1fr;}
+    }
+
+    .gallery-main{
+      border-radius:22px;
+      background:#000;
+      position:relative;
+      cursor:zoom-in;
+      max-height:70vh;
+      overflow:hidden;
+      display:flex;align-items:center;justify-content:center;
+    }
+    .gallery-main img,
+    .gallery-main video{
+      width:100%;height:100%;object-fit:contain;
+      transition:transform .3s ease-out;
+    }
+    .gallery-main.zoomed{
+      cursor:zoom-out;
+      overflow:auto;
+    }
+    .gallery-main.zoomed img{
+      transform:scale(1.4);
+      transform-origin:center center;
+    }
+    .gallery-thumbs{
+      display:flex;gap:.3rem;margin-top:.4rem;
+      overflow-x:auto;padding-bottom:.2rem;
+    }
+    .gallery-thumbs img{
+      width:60px;height:60px;border-radius:12px;
+      object-fit:cover;border:2px solid transparent;cursor:pointer;
+    }
+    .gallery-thumbs img.active{
+      border-color:var(--primary);
+    }
+
+    .detail-meta{
+      font-size:.78rem;color:var(--muted);margin-bottom:.35rem;
+    }
+    .detail-price{
+      font-size:1rem;font-weight:600;margin-bottom:.3rem;
+      display:flex;align-items:center;gap:.35rem;
+    }
+    .pill-group{display:flex;flex-wrap:wrap;gap:.25rem;margin:.3rem 0;}
+    .pill{
+      padding:.15rem .55rem;border-radius:999px;
+      border:1px solid var(--border);
+      font-size:.75rem;background:#f5f5f7;
+      cursor:pointer;
+    }
+    .pill.active{
+      background:#000;color:#fff;border-color:#000;
+    }
+    .qty-input{
+      display:flex;align-items:center;gap:.25rem;margin-top:.25rem;
+    }
+    .qty-input button{
+      width:26px;height:26px;border-radius:999px;
+      border:1px solid var(--border);background:#fff;
+    }
+    .qty-input input{
+      width:46px;text-align:center;border-radius:10px;
+      border:1px solid var(--border);padding:.15rem;
+    }
+    .detail-actions{
+      display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.6rem;
+    }
+
+    /* PANIER */
+    #cartDrawer{
+      position:fixed;top:0;right:0;height:100%;width:100%;max-width:360px;
+      background:#fff;
+      box-shadow:-18px 0 40px rgba(0,0,0,.35);
+      transform:translateX(100%);
+      transition:transform .24s ease-out;
+      z-index:70;
+      display:flex;flex-direction:column;
+    }
+    #cartDrawer.open{transform:translateX(0);}
+    .cart-header{
+      padding:.9rem .85rem;border-bottom:1px solid var(--border);
+      display:flex;align-items:center;justify-content:space-between;gap:.5rem;
+    }
+    .cart-body{
+      flex:1;overflow:auto;padding:.7rem .85rem;font-size:.8rem;
+    }
+    .cart-item{
+      display:flex;gap:.55rem;margin-bottom:.6rem;
+      padding-bottom:.55rem;border-bottom:1px solid #e5e5ea;
+    }
+    .cart-item img{
+      width:60px;height:76px;border-radius:16px;object-fit:cover;
+    }
+    .cart-item-title{font-weight:600;}
+    .cart-item-meta{font-size:.72rem;color:var(--muted);margin:.15rem 0;}
+    .cart-item-footer{
+      display:flex;align-items:center;justify-content:space-between;
+      gap:.35rem;font-size:.75rem;
+    }
+    .cart-footer{
+      border-top:1px solid var(--border);
+      padding:.7rem .85rem;font-size:.8rem;
+    }
+    .cart-total-row{
+      display:flex;align-items:center;justify-content:space-between;margin-bottom:.4rem;
+    }
+    .cart-empty{text-align:center;color:var(--muted);padding-top:.7rem;font-size:.78rem;}
+
+    .field{
+      display:flex;flex-direction:column;gap:.18rem;font-size:.8rem;margin-bottom:.4rem;
+    }
+    .field label{font-weight:500;}
+    .field input,.field textarea{
+      border-radius:10px;border:1px solid var(--border);
+      padding:.3rem .5rem;font-size:.8rem;
+    }
+    .field textarea{resize:vertical;min-height:60px;}
+
+    /* CONTACT */
+    .contact-grid{
+      display:grid;grid-template-columns:1.05fr .95fr;gap:1rem;
+    }
+    @media(max-width:900px){
+      .contact-grid{grid-template-columns:1fr;}
+    }
+    .card{
+      background:#fff;border-radius:var(--radius-lg);
+      padding:.95rem;border:1px solid var(--border);
+      box-shadow:0 16px 34px rgba(0,0,0,.06);
+      font-size:.85rem;
+    }
+    .card h3{font-size:.95rem;margin-bottom:.35rem;}
+    .card p{margin-bottom:.4rem;}
+    .badge-soft{
+      display:inline-flex;align-items:center;gap:.3rem;
+      padding:.15rem .55rem;border-radius:999px;
+      background:#f5f5f7;font-size:.75rem;color:var(--muted);
+    }
+    .badge-soft .dot{
+      width:7px;height:7px;border-radius:999px;background:#34c759;
+    }
+    .map-embed{
+      border-radius:20px;overflow:hidden;border:1px solid var(--border);
+    }
+
+    /* ADMIN */
+    .admin-banner{
+      font-size:.8rem;color:var(--muted);
+      margin-bottom:.6rem;
+    }
+    .admin-toolbar{
+      display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.6rem;font-size:.8rem;
+    }
+    .admin-layout{
+      display:grid;grid-template-columns:1.1fr .9fr;gap:.8rem;
+    }
+    @media(max-width:960px){
+      .admin-layout{grid-template-columns:1fr;}
+    }
+    .table-wrapper{
+      max-height:340px;overflow:auto;border-radius:18px;
+      border:1px solid var(--border);background:#fff;
+    }
+    table{width:100%;border-collapse:collapse;font-size:.78rem;}
+    thead{position:sticky;top:0;background:#f5f5f7;}
+    th,td{padding:.32rem .5rem;border-bottom:1px solid #e5e5ea;text-align:left;}
+    th{font-weight:600;font-size:.72rem;white-space:nowrap;}
+    tr:hover{background:#f9f9fb;}
+    .status-tag{
+      display:inline-flex;align-items:center;gap:.25rem;
+      padding:.12rem .5rem;border-radius:999px;
+      font-size:.68rem;border:1px solid var(--border);
+    }
+    .status-tag.on{background:#e5ffe9;color:#166534;border-color:#bbf7d0;}
+    .status-tag.off{background:#fee2e2;color:#b91c1c;border-color:#fecaca;}
+
+    /* FOOTER & TOAST */
+    footer{
+      border-top:1px solid var(--border);
+      padding:1rem 0 1.3rem;
+      background:#fff;
+      font-size:.78rem;
+      color:var(--muted);
+    }
+    .footer-grid{
+      display:grid;grid-template-columns:1fr 1fr;gap:.8rem;
+    }
+    @media(max-width:720px){
+      .footer-grid{grid-template-columns:1fr;}
+    }
+    .footer-links{
+      display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.3rem;
+    }
+    .footer-links a{
+      padding:.16rem .5rem;border-radius:999px;border:1px solid var(--border);
+      color:var(--muted);
+    }
+
+    #toast{
+      position:fixed;bottom:1.2rem;left:50%;
+      transform:translateX(-50%);
+      background:#111827;color:#fff;
+      padding:.4rem .9rem;border-radius:999px;
+      font-size:.78rem;display:none;z-index:90;
+      box-shadow:0 22px 40px rgba(0,0,0,.6);
+      max-width:90%;text-align:center;
+    }
+    #toast.success{background:#15803d;}
+    #toast.error{background:#b91c1c;}
+
+    .sr-only{
+      position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+      overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container header-inner">
+    <div class="brand">
+      <div class="brand-logo" aria-hidden="true"></div>
+      <div>
+        <div class="brand-text-main">La Maison Apple</div>
+        <div class="brand-text-sub">Apple neuf & occasions propres – Abidjan</div>
+      </div>
+    </div>
+
+    <nav aria-label="Navigation principale">
+      <div class="nav-links">
+        <a href="#hero" class="active">Accueil</a>
+        <a href="#store">Boutique</a>
+        <a href="#contact">Contact</a>
+        <a href="#admin">Admin</a>
+      </div>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="btn-outline btn" id="whatsHeaderBtn" type="button">WhatsApp</button>
+      <div class="cart-wrapper">
+        <button class="icon-btn" id="cartOpenBtn" type="button" aria-label="Ouvrir le panier">🛒</button>
+        <span class="cart-badge" id="cartCount">0</span>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="search-bar" role="search">
+      <div class="search-icon">🔍</div>
+      <input id="searchInput" type="search" placeholder="Rechercher un iPhone, Mac, iPad…" aria-label="Rechercher un produit">
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="container hero" id="hero">
+    <div>
+      <h1 class="hero-title">Votre boutique Apple de confiance à Abidjan.</h1>
+      <p class="hero-sub">
+        iPhone, iPad, MacBook, Apple Watch et AirPods <strong>neufs & occasions propres</strong>,
+        soigneusement sélectionnés, avec accompagnement et conseils personnalisés.
+      </p>
+      <div class="hero-tags">
+        <span class="tag">📱 iPhone récents & séries précédentes</span>
+        <span class="tag">💼 MacBook & iPad pour le travail & les études</span>
+        <span class="tag">📦 Retrait & livraison à Abidjan</span>
+      </div>
+      <div class="hero-actions">
+        <button class="btn" type="button" onclick="document.getElementById('store').scrollIntoView({behavior:'smooth'})">
+          Découvrir les modèles disponibles
+        </button>
+        <button class="btn-outline btn" type="button" id="whatsHeroBtn">
+          Parler à un conseiller
+        </button>
+      </div>
+    </div>
+    <div class="hero-card" aria-hidden="true">
+      <div class="hero-chip">
+        <span class="dot"></span><span>Nouveaux arrivages iPhone & MacBook</span>
+      </div>
+      <div class="hero-card-main">
+        <h2>Des appareils Apple testés, propres et prêts à l’usage.</h2>
+        <p>
+          Chaque appareil est vérifié, nettoyé et préparé avec soin. Nous vous aidons à
+          choisir la bonne capacité, la bonne couleur et la bonne gamme.
+        </p>
+      </div>
+      <div class="hero-image">
+        <div class="hero-iphone">
+          <div class="hero-iphone-inner"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOUTIQUE -->
+  <section class="container" id="store" aria-label="Boutique La Maison Apple">
+    <div class="section-header">
+      <div>
+        <h2>Boutique</h2>
+        <div class="section-sub">
+          iPhone, iPad, MacBook, Apple Watch, AirPods et accessoires disponibles actuellement.
+        </div>
+      </div>
+    </div>
+
+    <div id="categoryFilters" class="category-chips"></div>
+
+    <div id="productsGrid" class="product-grid" aria-live="polite"></div>
+    <div id="productsPagination" class="pagination" aria-label="Pagination des produits"></div>
+  </section>
+
+  <!-- MODALE PRODUIT -->
+  <div class="modal-backdrop" id="productModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="productModalTitle">
+    <div class="modal">
+      <div class="modal-header">
+        <div class="modal-title" id="productModalTitle">Détail produit</div>
+        <button class="modal-close" id="productModalCloseBtn" type="button" aria-label="Fermer la fiche produit">✕</button>
+      </div>
+      <div class="modal-body">
+        <div>
+          <div class="gallery-main" id="galleryMain"></div>
+          <div class="gallery-thumbs" id="galleryThumbs"></div>
+        </div>
+        <div id="productDetailPanel"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PANIER -->
+  <aside id="cartDrawer" aria-label="Panier" aria-hidden="true">
+    <div class="cart-header">
+      <div>
+        <strong>Panier</strong>
+        <div id="cartHeaderSubtitle" style="font-size:.72rem;color:var(--muted);">Votre sélection La Maison Apple</div>
+      </div>
+      <button class="modal-close" id="cartCloseBtn" type="button" aria-label="Fermer le panier">✕</button>
+    </div>
+    <div class="cart-body">
+      <div id="cartItems"></div>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <strong><span id="cartTotal">0</span> FCFA</strong>
+      </div>
+      <form id="cartClientForm" autocomplete="on" novalidate>
+        <input type="text" id="cartHoneypot" name="website" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="field">
+          <label for="clientName">Nom complet *</label>
+          <input id="clientName" name="clientName" required placeholder="Ex : Ibrahim B.">
+        </div>
+        <div class="field">
+          <label for="clientPhone">Téléphone (WhatsApp) *</label>
+          <input id="clientPhone" name="clientPhone" required placeholder="+22501722066">
+        </div>
+        <div class="field">
+          <label for="clientAddress">Adresse / localisation *</label>
+          <textarea id="clientAddress" name="clientAddress" required placeholder="Quartier, commune, repères…"></textarea>
+        </div>
+        <button class="btn" id="checkoutBtn" type="submit" style="width:100%;justify-content:center;margin-top:.25rem;">
+          Terminer la commande sur WhatsApp
+        </button>
+      </form>
+    </div>
+  </aside>
+
+  <!-- CONTACT -->
+  <section class="container" id="contact" style="padding-top:1.7rem;">
+    <div class="section-header">
+      <div>
+        <h2>À propos & contact</h2>
+        <div class="section-sub">La Maison Apple · Boutique de téléphonie mobile · Abidjan, Côte d’Ivoire.</div>
+      </div>
+      <button class="btn-outline btn btn-sm" id="whatsContactBtn" type="button">
+        Écrire sur WhatsApp
+      </button>
+    </div>
+
+    <div class="contact-grid">
+      <article class="card">
+        <h3>La Maison Apple</h3>
+        <p>
+          Vos appareils Apple neufs et d’occasions propres sont disponibles :
+          iPhone, iPad, MacBook, Apple Watch, AirPods, accessoires et plus encore.
+        </p>
+        <p>
+          <span class="badge-soft"><span class="dot"></span>📍 Localisation : sur Yango (Rue N16), Abidjan</span>
+        </p>
+        <p>
+          <strong>Contacts :</strong><br>
+          Téléphone : 0101722066<br>
+          WhatsApp : <a href="https://wa.me/22501722066" target="_blank" rel="noopener">+225 01 72 20 66</a><br>
+          Email : <a href="mailto:benibrahim2607@gmail.com">benibrahim2607@gmail.com</a>
+        </p>
+        <p>
+          <strong>Horaires :</strong><br>
+          Boutique indiquée “Toujours ouverte” sur la page Facebook. Confirmez sur WhatsApp avant de vous déplacer.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>Nous trouver</h3>
+        <p>
+          Nous sommes situés à Abidjan, sur Yango (Rue N16). Utilisez la carte interactive pour
+          vous repérer et lancer votre itinéraire sur Google Maps.
+        </p>
+        <div class="map-embed" aria-label="Carte vers La Maison Apple">
+          <iframe id="mapIframe" title="Localisation La Maison Apple"
+                  src=""
+                  width="100%" height="240" style="border:0;" loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <p style="margin-top:.4rem;">
+          <button class="btn-outline btn btn-sm" id="mapRouteBtn" type="button">
+            Ouvrir l’itinéraire dans Google Maps
+          </button>
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ADMIN -->
+  <section class="container" id="admin" style="padding-top:1.7rem;">
+    <div class="section-header">
+      <div>
+        <h2>Dashboard admin</h2>
+        <div class="section-sub">Gestion du catalogue La Maison Apple (connecté à Google Sheets).</div>
+      </div>
+      <span class="badge-soft" id="apiStatusBadge">
+        <span class="dot"></span> API Sheets : en attente
+      </span>
+    </div>
+    <p class="admin-banner">
+      🔐 Accès réservé. Authentification simple côté client pour la démonstration.
+      Pour la production, prévoir une authentification serveur plus avancée.
+    </p>
+
+    <!-- Carte login -->
+    <div class="card" id="adminLoginCard" style="max-width:420px;">
+      <form id="adminLoginForm" autocomplete="off" novalidate>
+        <div class="field">
+          <label for="adminUser">Identifiant</label>
+          <input id="adminUser" name="adminUser" required placeholder="ADMIN">
+        </div>
+        <div class="field">
+          <label for="adminPass">Mot de passe</label>
+          <input id="adminPass" name="adminPass" type="password" required placeholder="Mot de passe admin">
+        </div>
+        <button class="btn" type="submit" style="margin-top:.35rem;">Connexion</button>
+      </form>
+    </div>
+
+    <!-- Panel admin -->
+    <div class="card" id="adminPanel" style="display:none;margin-top:.8rem;">
+      <div class="admin-toolbar">
+        <button class="btn-outline btn btn-sm" type="button" id="adminNewBtn">Nouveau produit</button>
+        <button class="btn-outline btn btn-sm" type="button" id="adminRefreshBtn">Rafraîchir depuis Sheets</button>
+        <button class="btn-outline btn btn-sm" type="button" id="adminExportJsonBtn">Exporter JSON</button>
+        <button class="btn-outline btn btn-sm" type="button" id="adminExportCsvBtn">Exporter CSV</button>
+        <button class="btn-outline btn btn-sm" type="button" id="adminLogoutBtn">Se déconnecter</button>
+      </div>
+
+      <div class="admin-layout">
+        <div>
+          <div class="field">
+            <label for="adminSearch">Rechercher dans les produits</label>
+            <input id="adminSearch" placeholder="Nom, catégorie…">
+          </div>
+          <div class="table-wrapper" aria-label="Liste des produits (admin)">
+            <table>
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Nom</th>
+                  <th>Catégorie</th>
+                  <th>Prix</th>
+                  <th>Stock</th>
+                  <th>Visible</th>
+                </tr>
+              </thead>
+              <tbody id="adminTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div>
+          <h3 style="font-size:.9rem;margin-bottom:.4rem;">Fiche produit</h3>
+          <form id="productForm" autocomplete="off" novalidate>
+            <input type="hidden" id="prodId">
+            <input type="text" id="adminHoneypot" name="website" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="field">
+              <label for="prodNom">Nom *</label>
+              <input id="prodNom" required>
+            </div>
+            <div class="field">
+              <label for="prodPrix">Prix (FCFA) *</label>
+              <input id="prodPrix" type="number" min="0" step="1" required>
+            </div>
+            <div class="field">
+              <label for="prodOldPrice">Ancien prix (option, pour promo)</label>
+              <input id="prodOldPrice" type="number" min="0" step="1">
+            </div>
+            <div class="field">
+              <label for="prodDescription">Description *</label>
+              <textarea id="prodDescription" required></textarea>
+            </div>
+            <div class="field">
+              <label for="prodCategorie">Catégorie *</label>
+              <input id="prodCategorie" required placeholder="iPhone, MacBook, iPad…">
+            </div>
+            <div class="field">
+              <label for="prodImages">Images (URLs séparées par des virgules) *</label>
+              <textarea id="prodImages" required placeholder="https://... , https://..."></textarea>
+            </div>
+            <div class="field">
+              <label for="prodVideo">VideoURL (option)</label>
+              <input id="prodVideo" placeholder="https://...">
+            </div>
+            <div class="field">
+              <label for="prodTailles">Capacités / variantes (séparées par des virgules)</label>
+              <input id="prodTailles" placeholder="128 Go,256 Go…">
+            </div>
+            <div class="field">
+              <label for="prodCouleurs">Couleurs (séparées par des virgules)</label>
+              <input id="prodCouleurs" placeholder="Noir, Bleu, Argent…">
+            </div>
+            <div class="field">
+              <label for="prodStock">Stock (option)</label>
+              <input id="prodStock" type="number" min="0" step="1">
+            </div>
+            <div class="field">
+              <label for="prodEtat">État (Neuf, Occasion propre…)</label>
+              <input id="prodEtat" placeholder="Neuf, Occasion A+…">
+            </div>
+            <div class="field" style="flex-direction:row;align-items:center;gap:.4rem;">
+              <input id="prodVisible" type="checkbox" checked>
+              <label for="prodVisible">Visible dans la boutique</label>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.35rem;">
+              <button class="btn btn-sm" type="submit" id="prodSaveBtn">Enregistrer (Créer / Mettre à jour)</button>
+              <button class="btn-outline btn btn-sm" type="button" id="prodDeleteBtn">Supprimer</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-links">
+        <a href="#hero">Accueil</a>
+        <a href="#store">Boutique</a>
+        <a href="#contact">Contact</a>
+        <a href="#admin">Admin</a>
+      </div>
+      <div>
+        © <span id="yearSpan"></span> La Maison Apple – Données collectées uniquement pour la gestion des commandes
+        (nom, téléphone, adresse) via WhatsApp.
+      </div>
+    </div>
+    <div>
+      En utilisant ce site, vous acceptez que les informations de commande soient transmises via WhatsApp à La Maison Apple.
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+  // ==== CONFIG ===============================================================
+  const CONFIG = {
+    WHATSAPP_NUMBER: "+22501722066",
+    APPS_SCRIPT_URL: "https://script.google.com/macros/s/AKfycbwZ1jg10nDvvwqKbCdf9ll4J29GBiKf_O79VCZWqd70UsY--69yrDM6DyZCAAyBCox9/exec",
+    API_TOKEN: "la-maison-apple-secret-2025",
+    CACHE_TTL_MS: 5 * 60 * 1000,
+    MAP_IFRAME_SRC: "https://www.google.com/maps?q=Abidjan%20Rue%20N16%20Yango&output=embed",
+    MAP_ROUTE_URL: "https://www.google.com/maps/dir/?api=1&destination=Abidjan%2C%20Rue%20N16%20Yango",
+    ADMIN_USERNAME: "ADMIN",
+    ADMIN_PASSWORD: "MaisonApple2025"
+  };
+
+  const LS_KEYS = {
+    CART: "lmapple.cart",
+    CACHE: "lmapple.cache.products",
+    SESSION: "lmapple.session"
+  };
+
+  const state = {
+    products: [],
+    adminProducts: [],
+    filtered: [],
+    cart: [],
+    currentPage: 1,
+    perPage: 12,
+    activeCategory: "__all",
+    adminLogged: false
+  };
+
+  // ==== UTILITAIRES ==========================================================
+  function showToast(msg, type = "info") {
+    const el = document.getElementById("toast");
+    if (!el) return;
+    el.textContent = msg;
+    el.className = "";
+    if (type === "success") el.classList.add("success");
+    if (type === "error") el.classList.add("error");
+    el.style.display = "block";
+    setTimeout(() => {
+      el.style.display = "none";
+    }, 2600);
+  }
+
+  function formatPrice(v) {
+    const n = Number(v || 0);
+    return n.toLocaleString("fr-FR", { maximumFractionDigits: 0 });
+  }
+
+  function parseCsvList(str) {
+    if (!str) return [];
+    return String(str).split(",").map(s => s.trim()).filter(Boolean);
+  }
+
+  function isValidUrl(str) {
+    if (!str) return false;
+    try {
+      new URL(str);
+      return true;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function debounce(fn, delay) {
+    let t;
+    return (...args) => {
+      clearTimeout(t);
+      t = setTimeout(() => fn(...args), delay);
+    };
+  }
+
+  function setApiStatus(text, ok = true) {
+    const badge = document.getElementById("apiStatusBadge");
+    if (!badge) return;
+    const color = ok ? "#34c759" : "#ff3b30";
+    badge.innerHTML = `<span class="dot" style="background:${color};"></span> API Sheets : ${text}`;
+  }
+
+  // ==== CACHE PRODUITS =======================================================
+  function loadCache() {
+    try {
+      const raw = localStorage.getItem(LS_KEYS.CACHE);
+      if (!raw) return null;
+      const data = JSON.parse(raw);
+      if (!data || !Array.isArray(data.products)) return null;
+      if (Date.now() - (data.timestamp || 0) > CONFIG.CACHE_TTL_MS) return null;
+      return data;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function saveCache(products) {
+    try {
+      localStorage.setItem(LS_KEYS.CACHE, JSON.stringify({
+        products,
+        timestamp: Date.now()
+      }));
+    } catch (e) {}
+  }
+
+  function clearCache() {
+    localStorage.removeItem(LS_KEYS.CACHE);
+  }
+
+  // ==== PANIER ===============================================================
+  function loadCart() {
+    try {
+      const raw = localStorage.getItem(LS_KEYS.CART);
+      if (!raw) return [];
+      const cart = JSON.parse(raw);
+      return Array.isArray(cart) ? cart : [];
+    } catch (e) {
+      return [];
+    }
+  }
+
+  function saveCart() {
+    try {
+      localStorage.setItem(LS_KEYS.CART, JSON.stringify(state.cart));
+    } catch (e) {}
+  }
+
+  function updateCartCount() {
+    const el = document.getElementById("cartCount");
+    const count = state.cart.reduce((sum, it) => sum + Number(it.qty || 0), 0);
+    if (el) el.textContent = count;
+  }
+
+  function openCart() {
+    const drawer = document.getElementById("cartDrawer");
+    if (drawer) {
+      drawer.classList.add("open");
+      drawer.setAttribute("aria-hidden", "false");
+    }
+  }
+
+  function closeCart() {
+    const drawer = document.getElementById("cartDrawer");
+    if (drawer) {
+      drawer.classList.remove("open");
+      drawer.setAttribute("aria-hidden", "true");
+    }
+  }
+
+  function addToCart(product, opts) {
+    const size = opts.size || "";
+    const color = opts.color || "";
+    const qty = Math.max(1, Number(opts.qty || 1));
+    const key = (product.ID || "") + "|" + size + "|" + color;
+    const existing = state.cart.find(it => it.key === key);
+    const images = parseCsvList(product.Images);
+    const img = images.find(isValidUrl) || "";
+
+    if (existing) {
+      existing.qty += qty;
+    } else {
+      state.cart.push({
+        key,
+        id: product.ID,
+        name: product.Nom || "Produit Apple",
+        price: Number(product.Prix || 0),
+        size,
+        color,
+        qty,
+        img
+      });
+    }
+    saveCart();
+    updateCartCount();
+    updateCart();
+  }
+
+  function addToCartQuick(product) {
+    addToCart(product, { size: "", color: "", qty: 1 });
+    showToast("Ajouté au panier", "success");
+    updateCart();
+  }
+
+  function updateCart() {
+    const container = document.getElementById("cartItems");
+    const totalEl = document.getElementById("cartTotal");
+    const subtitle = document.getElementById("cartHeaderSubtitle");
+    if (!container || !totalEl) return;
+
+    container.innerHTML = "";
+    if (!state.cart.length) {
+      container.innerHTML = '<div class="cart-empty">Votre panier est vide.</div>';
+      totalEl.textContent = "0";
+      if (subtitle) subtitle.textContent = "Aucun article sélectionné.";
+      return;
+    }
+
+    let total = 0;
+    state.cart.forEach(item => {
+      total += item.price * item.qty;
+      const div = document.createElement("div");
+      div.className = "cart-item";
+      div.innerHTML = `
+        ${item.img ? `<img src="${item.img}" alt="${(item.name || "Produit Apple").replace(/"/g, '&quot;')}" loading="lazy">` : ""}
+        <div style="flex:1;">
+          <div class="cart-item-title">${item.name}</div>
+          <div class="cart-item-meta">
+            ${item.size ? `Capacité : ${item.size} · ` : ""}${item.color ? `Couleur : ${item.color}` : ""}
+          </div>
+          <div class="cart-item-footer">
+            <div>
+              ${formatPrice(item.price)} FCFA<br>
+              <span style="font-size:.7rem;color:var(--muted);">Qté : ${item.qty}</span>
+            </div>
+            <button type="button">Retirer</button>
+          </div>
+        </div>
+      `;
+      div.querySelector("button").addEventListener("click", () => {
+        state.cart = state.cart.filter(it => it.key !== item.key);
+        saveCart();
+        updateCartCount();
+        updateCart();
+      });
+      container.appendChild(div);
+    });
+
+    totalEl.textContent = formatPrice(total);
+    if (subtitle) subtitle.textContent = state.cart.length + " article(s) sélectionné(s).";
+  }
+
+  // ==== API GOOGLE APPS SCRIPT ==============================================
+  async function apiGetProducts(opts = {}) {
+    const params = new URLSearchParams({
+      action: "list",
+      token: CONFIG.API_TOKEN
+    });
+    if (opts.admin) params.append("admin", "true");
+    else params.append("public", "true");
+
+    const url = CONFIG.APPS_SCRIPT_URL + "?" + params.toString();
+    const res = await fetch(url, { method: "GET" });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const json = await res.json();
+    if (Array.isArray(json)) return json;
+    if (json && Array.isArray(json.data)) return json.data;
+    return [];
+  }
+
+  async function apiPost(action, payload) {
+    const url = CONFIG.APPS_SCRIPT_URL;
+    const body = Object.assign({ action, token: CONFIG.API_TOKEN }, payload || {});
+    const res = await fetch(url, {
+      method: "POST",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(body)
+    });
+    const text = await res.text();
+    let data = {};
+    try { data = JSON.parse(text); } catch (e) { data = { raw: text }; }
+    if (!res.ok) {
+      const msg = data && data.error ? data.error : ("HTTP " + res.status);
+      throw new Error(msg);
+    }
+    if (data && data.error) throw new Error(data.error);
+    return data;
+  }
+
+  async function loadProducts(initial = false) {
+    const grid = document.getElementById("productsGrid");
+    const pagination = document.getElementById("productsPagination");
+
+    if (initial && grid) {
+      grid.innerHTML = "";
+      for (let i = 0; i < 8; i++) {
+        const card = document.createElement("article");
+        card.className = "product-card";
+        card.innerHTML = `
+          <div class="product-media">
+            <div class="product-media-inner skeleton"></div>
+          </div>
+          <div class="product-body">
+            <div class="skeleton" style="height:14px;width:70%;border-radius:8px;"></div>
+            <div class="skeleton" style="height:12px;width:40%;border-radius:8px;margin-top:6px;"></div>
+          </div>
+        `;
+        grid.appendChild(card);
+      }
+      if (pagination) pagination.innerHTML = "";
+    }
+
+    try {
+      const cached = loadCache();
+      if (cached) {
+        state.products = cached.products;
+        applyFiltersAndRender();
+        setApiStatus("cache local", true);
+      }
+      const list = await apiGetProducts({ admin: false });
+      state.products = Array.isArray(list) ? list : [];
+      saveCache(state.products);
+      applyFiltersAndRender();
+      setApiStatus("en ligne", true);
+    } catch (err) {
+      console.error(err);
+      if (!state.products.length) {
+        state.products = [];
+        applyFiltersAndRender();
+        showToast("Impossible de charger les produits.", "error");
+      }
+      setApiStatus("erreur API", false);
+    }
+  }
+
+  async function loadAdminProducts() {
+    try {
+      const list = await apiGetProducts({ admin: true });
+      state.adminProducts = Array.isArray(list) ? list : [];
+      setApiStatus("en ligne (admin)", true);
+      renderAdminTable();
+    } catch (err) {
+      console.error(err);
+      showToast("Erreur API admin : " + (err.message || ""), "error");
+      setApiStatus("erreur API", false);
+    }
+  }
+
+  // ==== FILTRES & RENDER =====================================================
+  function applyFiltersAndRender() {
+    const searchValue = (document.getElementById("searchInput")?.value || "").toLowerCase();
+    let list = state.products.filter(p => String(p.Visible).toLowerCase() === "true");
+
+    // Filtre catégorie
+    if (state.activeCategory !== "__all") {
+      list = list.filter(p => (p.Categorie || "").toLowerCase() === state.activeCategory.toLowerCase());
+    }
+
+    // Filtre recherche
+    if (searchValue) {
+      list = list.filter(p => {
+        const txt = ((p.Nom || "") + " " + (p.Description || "") + " " + (p.Categorie || "")).toLowerCase();
+        return txt.includes(searchValue);
+      });
+    }
+
+    state.filtered = list;
+    state.currentPage = 1;
+    renderCategories();
+    renderProducts();
+  }
+
+  function renderCategories() {
+    const container = document.getElementById("categoryFilters");
+    if (!container) return;
+
+    const categories = new Set();
+    state.products.forEach(p => {
+      const c = (p.Categorie || "").trim();
+      if (c) categories.add(c);
+    });
+
+    container.innerHTML = "";
+
+    const btnAll = document.createElement("button");
+    btnAll.type = "button";
+    btnAll.textContent = "Tous les produits";
+    btnAll.className = state.activeCategory === "__all" ? "active" : "";
+    btnAll.addEventListener("click", () => {
+      state.activeCategory = "__all";
+      applyFiltersAndRender();
+    });
+    container.appendChild(btnAll);
+
+    categories.forEach(cat => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.textContent = cat;
+      if (state.activeCategory === cat) btn.classList.add("active");
+      btn.addEventListener("click", () => {
+        state.activeCategory = cat;
+        applyFiltersAndRender();
+      });
+      container.appendChild(btn);
+    });
+  }
+
+  function getPaginatedProducts() {
+    const list = state.filtered;
+    const perPage = state.perPage;
+    const total = list.length;
+    const maxPage = Math.max(1, Math.ceil(total / perPage));
+    if (state.currentPage > maxPage) state.currentPage = maxPage;
+    const start = (state.currentPage - 1) * perPage;
+    const end = start + perPage;
+    return {
+      items: list.slice(start, end),
+      maxPage
+    };
+  }
+
+  function isNewProduct(createdAt) {
+    if (!createdAt) return false;
+    const d = new Date(createdAt);
+    if (isNaN(d.getTime())) return false;
+    const diff = Date.now() - d.getTime();
+    return diff <= 14 * 24 * 60 * 60 * 1000;
+  }
+
+  function renderProducts() {
+    const grid = document.getElementById("productsGrid");
+    const pagination = document.getElementById("productsPagination");
+    if (!grid || !pagination) return;
+
+    grid.innerHTML = "";
+    pagination.innerHTML = "";
+
+    const { items, maxPage } = getPaginatedProducts();
+    if (!items.length) {
+      grid.innerHTML = '<p style="font-size:.8rem;color:var(--muted);grid-column:1/-1;">Aucun produit disponible pour le moment.</p>';
+      return;
+    }
+
+    items.forEach(p => {
+      const card = document.createElement("article");
+      card.className = "product-card";
+      const images = parseCsvList(p.Images);
+      const imgSrc = images.find(isValidUrl) || "";
+      const hasOld = p.OldPrice && Number(p.OldPrice) > Number(p.Prix || 0);
+      const isNew = isNewProduct(p.CreatedAt);
+      const etat = (p.Etat || "").trim();
+
+      card.innerHTML = `
+        <div class="product-media">
+          <div class="product-media-inner">
+            ${imgSrc
+              ? `<img src="${imgSrc}" alt="${(p.Nom || "Produit Apple").replace(/"/g, '&quot;')}" loading="lazy">`
+              : `<div class="skeleton" style="width:100%;height:100%;"></div>`}
+          </div>
+          <div class="product-badges">
+            ${etat ? `<span class="badge-pill">${etat}</span>` : ""}
+            ${hasOld ? `<span class="badge-pill promo">Promo</span>` : ""}
+            ${isNew ? `<span class="badge-pill new">Nouveau</span>` : ""}
+          </div>
+        </div>
+        <div class="product-body">
+          <div class="product-title">${p.Nom || "Produit Apple"}</div>
+          <div class="product-sub">${p.Categorie || ""}</div>
+          <div class="product-price">
+            <span>${formatPrice(p.Prix)} FCFA</span>
+            ${hasOld ? `<span class="product-price-old">${formatPrice(p.OldPrice)} FCFA</span>` : ""}
+          </div>
+          <div class="product-actions">
+            <button class="btn btn-sm" type="button">Détails</button>
+            <button class="btn-outline btn btn-sm" type="button">Ajouter</button>
+          </div>
+        </div>
+      `;
+
+      const [btnView, btnAdd] = card.querySelectorAll(".product-actions button");
+      btnView.addEventListener("click", () => openProductModal(p));
+      btnAdd.addEventListener("click", () => addToCartQuick(p));
+
+      grid.appendChild(card);
+    });
+
+    if (maxPage > 1) {
+      for (let i = 1; i <= maxPage; i++) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.textContent = i;
+        if (i === state.currentPage) btn.classList.add("active");
+        btn.addEventListener("click", () => {
+          state.currentPage = i;
+          renderProducts();
+        });
+        pagination.appendChild(btn);
+      }
+    }
+  }
+
+  // ==== MODALE PRODUIT =======================================================
+  function openProductModal(product) {
+    const backdrop = document.getElementById("productModalBackdrop");
+    const titleEl = document.getElementById("productModalTitle");
+    const panel = document.getElementById("productDetailPanel");
+    const galleryMain = document.getElementById("galleryMain");
+    const galleryThumbs = document.getElementById("galleryThumbs");
+    if (!backdrop || !panel || !galleryMain || !galleryThumbs) return;
+
+    const images = parseCsvList(product.Images).filter(isValidUrl);
+    const hasVideo = product.VideoURL && isValidUrl(product.VideoURL);
+    let currentMediaIndex = 0;
+
+    function renderMain() {
+      galleryMain.classList.remove("zoomed");
+      if (hasVideo && currentMediaIndex === 0) {
+        galleryMain.innerHTML = `
+          <video controls playsinline>
+            <source src="${product.VideoURL}" type="video/mp4">
+            Votre navigateur ne supporte pas la vidéo HTML5.
+          </video>
+        `;
+      } else {
+        const idx = hasVideo ? currentMediaIndex - 1 : currentMediaIndex;
+        const src = images[idx] || "";
+        galleryMain.innerHTML = src
+          ? `<img src="${src}" alt="${(product.Nom || "Produit Apple").replace(/"/g, '&quot;')}" loading="lazy">`
+          : `<div class="skeleton" style="width:100%;height:100%;"></div>`;
+      }
+    }
+
+    function renderThumbs() {
+      galleryThumbs.innerHTML = "";
+      const medias = [];
+      if (hasVideo) medias.push({ type: "video", src: product.VideoURL });
+      images.forEach(src => medias.push({ type: "image", src }));
+
+      medias.forEach((m, idx) => {
+        const img = document.createElement("img");
+        img.src = m.src;
+        img.alt = m.type === "video" ? "Vidéo du produit" : "Aperçu du produit";
+        img.loading = "lazy";
+        if (idx === currentMediaIndex) img.classList.add("active");
+        img.addEventListener("click", () => {
+          currentMediaIndex = idx;
+          renderMain();
+          renderThumbs();
+        });
+        galleryThumbs.appendChild(img);
+      });
+    }
+
+    renderMain();
+    renderThumbs();
+
+    galleryMain.onclick = () => {
+      if (galleryMain.querySelector("video")) return;
+      galleryMain.classList.toggle("zoomed");
+    };
+
+    const sizes = parseCsvList(product.Tailles);
+    const colors = parseCsvList(product.Couleurs);
+    const stockText = product.Stock !== "" && product.Stock != null
+      ? `${product.Stock} en stock`
+      : "Stock limité";
+    const hasOld = product.OldPrice && Number(product.OldPrice) > Number(product.Prix || 0);
+    const etat = (product.Etat || "").trim();
+
+    if (titleEl) {
+      titleEl.textContent = product.Nom || "Produit Apple";
+    }
+
+    panel.innerHTML = "";
+    const wrapper = document.createElement("div");
+    wrapper.innerHTML = `
+      <div class="detail-price">
+        <span>${formatPrice(product.Prix)} FCFA</span>
+        ${hasOld ? `<span class="product-price-old">${formatPrice(product.OldPrice)} FCFA</span>` : ""}
+      </div>
+      <div class="detail-meta">
+        ${(product.Categorie || "Produit Apple")} ${etat ? "· " + etat : ""}<br>
+        <span>${stockText}</span>
+      </div>
+      <p style="margin-bottom:.4rem;">${product.Description || ""}</p>
+      <div>
+        <div style="margin-top:.3rem;">
+          <strong style="font-size:.8rem;">Capacités :</strong>
+          <div class="pill-group" id="detailSizes"></div>
+        </div>
+        <div style="margin-top:.3rem;">
+          <strong style="font-size:.8rem;">Couleurs :</strong>
+          <div class="pill-group" id="detailColors"></div>
+        </div>
+      </div>
+      <div style="margin-top:.4rem;">
+        <strong style="font-size:.8rem;">Quantité :</strong>
+        <div class="qty-input">
+          <button type="button" id="qtyMinusBtn">-</button>
+          <input type="number" id="qtyInput" value="1" min="1">
+          <button type="button" id="qtyPlusBtn">+</button>
+        </div>
+      </div>
+      <div class="detail-actions">
+        <button class="btn" type="button" id="addToCartBtn">Ajouter au panier</button>
+        <button class="btn-outline btn" type="button" id="shareProductBtn">Partager</button>
+      </div>
+    `;
+    panel.appendChild(wrapper);
+
+    const sizeContainer = panel.querySelector("#detailSizes");
+    const colorContainer = panel.querySelector("#detailColors");
+    let selectedSize = sizes[0] || "";
+    let selectedColor = colors[0] || "";
+
+    if (sizeContainer) {
+      sizes.forEach(s => {
+        const pill = document.createElement("button");
+        pill.type = "button";
+        pill.className = "pill" + (s === selectedSize ? " active" : "");
+        pill.textContent = s;
+        pill.addEventListener("click", () => {
+          selectedSize = s;
+          sizeContainer.querySelectorAll(".pill").forEach(el => {
+            el.classList.toggle("active", el.textContent === s);
+          });
+        });
+        sizeContainer.appendChild(pill);
+      });
+    }
+    if (colorContainer) {
+      colors.forEach(c => {
+        const pill = document.createElement("button");
+        pill.type = "button";
+        pill.className = "pill" + (c === selectedColor ? " active" : "");
+        pill.textContent = c;
+        pill.addEventListener("click", () => {
+          selectedColor = c;
+          colorContainer.querySelectorAll(".pill").forEach(el => {
+            el.classList.toggle("active", el.textContent === c);
+          });
+        });
+        colorContainer.appendChild(pill);
+      });
+    }
+
+    const qtyInput = panel.querySelector("#qtyInput");
+    panel.querySelector("#qtyMinusBtn")?.addEventListener("click", () => {
+      const v = Math.max(1, Number(qtyInput.value || 1) - 1);
+      qtyInput.value = v;
+    });
+    panel.querySelector("#qtyPlusBtn")?.addEventListener("click", () => {
+      const v = Math.max(1, Number(qtyInput.value || 1) + 1);
+      qtyInput.value = v;
+    });
+    panel.querySelector("#addToCartBtn")?.addEventListener("click", () => {
+      const qty = Math.max(1, Number(qtyInput.value || 1));
+      addToCart(product, { size: selectedSize, color: selectedColor, qty });
+      showToast("Ajouté au panier", "success");
+      openCart();
+    });
+    panel.querySelector("#shareProductBtn")?.addEventListener("click", () => {
+      const url = window.location.origin + window.location.pathname + "#prd=" + encodeURIComponent(product.ID || "");
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(url).then(() => showToast("Lien produit copié.", "success"));
+      } else {
+        prompt("Copiez ce lien :", url);
+      }
+    });
+
+    backdrop.classList.add("active");
+  }
+
+  function closeProductModal() {
+    const backdrop = document.getElementById("productModalBackdrop");
+    if (backdrop) backdrop.classList.remove("active");
+  }
+
+  // ==== ADMIN AUTH & UI ======================================================
+  function isAdminLogged() {
+    try {
+      return sessionStorage.getItem(LS_KEYS.SESSION) === "admin";
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function setAdminLogged(v) {
+    try {
+      if (v) sessionStorage.setItem(LS_KEYS.SESSION, "admin");
+      else sessionStorage.removeItem(LS_KEYS.SESSION);
+    } catch (e) {}
+    state.adminLogged = v;
+    const login = document.getElementById("adminLoginCard");
+    const panel = document.getElementById("adminPanel");
+    if (login) login.style.display = v ? "none" : "block";
+    if (panel) panel.style.display = v ? "block" : "none";
+  }
+
+  function handleAdminLogin(e) {
+    e.preventDefault();
+    const u = document.getElementById("adminUser").value.trim();
+    const p = document.getElementById("adminPass").value;
+    if (u === CONFIG.ADMIN_USERNAME && p === CONFIG.ADMIN_PASSWORD) {
+      setAdminLogged(true);
+      showToast("Connecté au dashboard.", "success");
+      loadAdminProducts();
+    } else {
+      showToast("Identifiants incorrects.", "error");
+    }
+  }
+
+  function handleAdminLogout() {
+    setAdminLogged(false);
+    showToast("Déconnecté.", "info");
+  }
+
+  function renderAdminTable() {
+    const tbody = document.getElementById("adminTableBody");
+    if (!tbody) return;
+    const q = (document.getElementById("adminSearch")?.value || "").toLowerCase();
+    let list = state.adminProducts.length ? [...state.adminProducts] : [...state.products];
+
+    if (q) {
+      list = list.filter(p => ((p.Nom || "") + " " + (p.Categorie || "")).toLowerCase().includes(q));
+    }
+
+    tbody.innerHTML = "";
+    list.forEach(p => {
+      const tr = document.createElement("tr");
+      tr.innerHTML = `
+        <td>${p.ID || ""}</td>
+        <td>${p.Nom || ""}</td>
+        <td>${p.Categorie || ""}</td>
+        <td>${formatPrice(p.Prix)}</td>
+        <td>${p.Stock || ""}</td>
+        <td>${String(p.Visible).toLowerCase() === "true"
+          ? '<span class="status-tag on">Oui</span>'
+          : '<span class="status-tag off">Non</span>'}</td>
+      `;
+      tr.addEventListener("click", () => fillProductForm(p));
+      tbody.appendChild(tr);
+    });
+  }
+
+  function fillProductForm(p) {
+    document.getElementById("prodId").value = p.ID || "";
+    document.getElementById("prodNom").value = p.Nom || "";
+    document.getElementById("prodPrix").value = p.Prix || "";
+    document.getElementById("prodOldPrice").value = p.OldPrice || "";
+    document.getElementById("prodDescription").value = p.Description || "";
+    document.getElementById("prodCategorie").value = p.Categorie || "";
+    document.getElementById("prodImages").value = p.Images || "";
+    document.getElementById("prodVideo").value = p.VideoURL || "";
+    document.getElementById("prodTailles").value = p.Tailles || "";
+    document.getElementById("prodCouleurs").value = p.Couleurs || "";
+    document.getElementById("prodStock").value = p.Stock || "";
+    document.getElementById("prodEtat").value = p.Etat || "";
+    document.getElementById("prodVisible").checked = String(p.Visible).toLowerCase() === "true";
+  }
+
+  function clearProductForm() {
+    document.getElementById("productForm").reset();
+    document.getElementById("prodId").value = "";
+    document.getElementById("prodVisible").checked = true;
+  }
+
+  async function handleProductSave(e) {
+    e.preventDefault();
+    const hp = document.getElementById("adminHoneypot");
+    if (hp && hp.value.trim()) {
+      showToast("Erreur de validation.", "error");
+      return;
+    }
+    const id = document.getElementById("prodId").value.trim();
+    const nom = document.getElementById("prodNom").value.trim();
+    const prix = parseFloat(document.getElementById("prodPrix").value);
+    const oldPriceStr = document.getElementById("prodOldPrice").value.trim();
+    const description = document.getElementById("prodDescription").value.trim();
+    const categorie = document.getElementById("prodCategorie").value.trim();
+    const images = document.getElementById("prodImages").value.trim();
+    const video = document.getElementById("prodVideo").value.trim();
+    const tailles = document.getElementById("prodTailles").value.trim();
+    const couleurs = document.getElementById("prodCouleurs").value.trim();
+    const stockStr = document.getElementById("prodStock").value.trim();
+    const etat = document.getElementById("prodEtat").value.trim();
+    const visible = document.getElementById("prodVisible").checked;
+
+    if (!nom || isNaN(prix) || !description || !categorie || !images) {
+      showToast("Champs obligatoires manquants (Nom, Prix, Description, Catégorie, Images).", "error");
+      return;
+    }
+
+    const prod = {
+      ID: id || "",
+      Nom: nom,
+      Prix: prix,
+      OldPrice: oldPriceStr,
+      Description: description,
+      Categorie: categorie,
+      Images: images,
+      VideoURL: video,
+      Tailles: tailles,
+      Couleurs: couleurs,
+      Stock: stockStr,
+      Etat: etat,
+      Visible: visible
+    };
+
+    const btn = document.getElementById("prodSaveBtn");
+    if (btn) btn.disabled = true;
+    try {
+      let action = "create";
+      if (id) action = "update";
+      const payload = { produit: prod };
+      await apiPost(action, payload);
+      clearCache();
+      showToast(action === "create" ? "Produit créé." : "Produit mis à jour.", "success");
+      await loadAdminProducts();
+      await loadProducts(false);
+      clearProductForm();
+    } catch (err) {
+      console.error(err);
+      showToast("Erreur API : " + (err.message || "enregistrement impossible"), "error");
+      setApiStatus("erreur API", false);
+    } finally {
+      if (btn) btn.disabled = false;
+    }
+  }
+
+  async function handleProductDelete() {
+    const id = document.getElementById("prodId").value.trim();
+    if (!id) {
+      showToast("Sélectionnez un produit à supprimer.", "error");
+      return;
+    }
+    if (!confirm("Supprimer définitivement ce produit ?")) return;
+    const btn = document.getElementById("prodDeleteBtn");
+    if (btn) btn.disabled = true;
+    try {
+      await apiPost("delete", { id });
+      clearProductForm();
+      clearCache();
+      showToast("Produit supprimé.", "success");
+      await loadAdminProducts();
+      await loadProducts(false);
+    } catch (err) {
+      console.error(err);
+      showToast("Erreur API : " + (err.message || "suppression impossible"), "error");
+      setApiStatus("erreur API", false);
+    } finally {
+      if (btn) btn.disabled = false;
+    }
+  }
+
+  function exportJson() {
+    const data = state.adminProducts.length ? state.adminProducts : state.products;
+    const json = JSON.stringify(data, null, 2);
+    const blob = new Blob([json], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "la-maison-apple-produits.json";
+    a.click();
+    URL.revokeObjectURL(url);
+  }
+
+  function exportCsv() {
+    const data = state.adminProducts.length ? state.adminProducts : state.products;
+    if (!data.length) {
+      showToast("Aucun produit à exporter.", "error");
+      return;
+    }
+    const headers = ["ID","Nom","Prix","OldPrice","Description","Categorie","Images","VideoURL","Tailles","Couleurs","Stock","Etat","Visible","CreatedAt","UpdatedAt"];
+    const rows = [headers.join(";")];
+    data.forEach(p => {
+      const row = headers.map(h => {
+        const val = p[h] ?? "";
+        const str = String(val).replace(/"/g, '""');
+        return `"${str}"`;
+      });
+      rows.push(row.join(";"));
+    });
+    const blob = new Blob([rows.join("\n")], { type:"text/csv;charset=utf-8;" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "la-maison-apple-produits.csv";
+    a.click();
+    URL.revokeObjectURL(url);
+  }
+
+  // ==== CHECKOUT WHATSAPP ====================================================
+  function validatePhone(phone) {
+    const re = /^(?:\+225)?0?\d{8,}$/;
+    return re.test(phone.trim());
+  }
+
+  function buildWhatsAppMessage(client) {
+    const lines = [];
+    lines.push("Nouvelle commande La Maison Apple");
+    lines.push("Client : " + client.name);
+    lines.push("Tél : " + client.phone);
+    lines.push("Adresse : " + client.address);
+    lines.push("");
+    lines.push("Articles :");
+    state.cart.forEach(item => {
+      const optParts = [];
+      if (item.size) optParts.push(item.size);
+      if (item.color) optParts.push(item.color);
+      const opt = optParts.length ? " (" + optParts.join("/") + ")" : "";
+      lines.push("- " + item.name + " x" + item.qty + opt + " — " + formatPrice(item.price) + " FCFA");
+    });
+    const total = state.cart.reduce((s, it) => s + it.price * it.qty, 0);
+    lines.push("");
+    lines.push("Total : " + formatPrice(total) + " FCFA");
+    return lines.join("\n");
+  }
+
+  function handleCheckout(e) {
+    e.preventDefault();
+    const hp = document.getElementById("cartHoneypot");
+    if (hp && hp.value.trim()) {
+      showToast("Erreur de validation du formulaire.", "error");
+      return;
+    }
+    if (!state.cart.length) {
+      showToast("Votre panier est vide.", "error");
+      return;
+    }
+    const name = document.getElementById("clientName").value.trim();
+    const phone = document.getElementById("clientPhone").value.trim();
+    const address = document.getElementById("clientAddress").value.trim();
+    if (!name || !phone || !address) {
+      showToast("Merci de remplir tous les champs obligatoires.", "error");
+      return;
+    }
+    if (!validatePhone(phone)) {
+      showToast("Numéro de téléphone invalide.", "error");
+      return;
+    }
+    const msg = buildWhatsAppMessage({ name, phone, address });
+    const encoded = encodeURIComponent(msg);
+    const num = CONFIG.WHATSAPP_NUMBER.replace("+", "");
+    const url = "https://wa.me/" + num + "?text=" + encoded;
+    window.open(url, "_blank");
+  }
+
+  // ==== WHATSAPP & MAP =======================================================
+  function openWhatsAppChat() {
+    const num = CONFIG.WHATSAPP_NUMBER.replace("+", "");
+    const url = "https://wa.me/" + num;
+    window.open(url, "_blank");
+  }
+
+  function handleHashChange() {
+    const hash = window.location.hash;
+    if (hash.startsWith("#prd=")) {
+      const id = decodeURIComponent(hash.substring(5));
+      const all = state.adminProducts.length ? state.adminProducts : state.products;
+      const product = all.find(p => p.ID === id);
+      if (product) openProductModal(product);
+    }
+  }
+
+  // ==== INIT =================================================================
+  function init() {
+    document.getElementById("yearSpan").textContent = new Date().getFullYear();
+    document.getElementById("mapIframe").src = CONFIG.MAP_IFRAME_SRC;
+
+    state.cart = loadCart();
+    updateCartCount();
+    updateCart();
+
+    document.getElementById("cartOpenBtn").addEventListener("click", openCart);
+    document.getElementById("cartCloseBtn").addEventListener("click", closeCart);
+    document.getElementById("cartClientForm").addEventListener("submit", handleCheckout);
+
+    document.getElementById("whatsHeaderBtn").addEventListener("click", openWhatsAppChat);
+    document.getElementById("whatsHeroBtn").addEventListener("click", openWhatsAppChat);
+    document.getElementById("whatsContactBtn").addEventListener("click", openWhatsAppChat);
+    document.getElementById("mapRouteBtn").addEventListener("click", () => window.open(CONFIG.MAP_ROUTE_URL, "_blank"));
+
+    document.getElementById("productModalCloseBtn").addEventListener("click", closeProductModal);
+    document.getElementById("productModalBackdrop").addEventListener("click", e => {
+      if (e.target.id === "productModalBackdrop") closeProductModal();
+    });
+
+    const searchInput = document.getElementById("searchInput");
+    if (searchInput) {
+      searchInput.addEventListener("input", debounce(applyFiltersAndRender, 200));
+    }
+
+    const cartDrawer = document.getElementById("cartDrawer");
+    cartDrawer.addEventListener("click", e => {
+      if (e.target.id === "cartDrawer") closeCart();
+    });
+
+    // Admin events
+    document.getElementById("adminLoginForm").addEventListener("submit", handleAdminLogin);
+    document.getElementById("adminLogoutBtn").addEventListener("click", handleAdminLogout);
+    document.getElementById("adminNewBtn").addEventListener("click", clearProductForm);
+    document.getElementById("productForm").addEventListener("submit", handleProductSave);
+    document.getElementById("prodDeleteBtn").addEventListener("click", handleProductDelete);
+    document.getElementById("adminRefreshBtn").addEventListener("click", () => { clearCache(); loadAdminProducts(); });
+    document.getElementById("adminExportJsonBtn").addEventListener("click", exportJson);
+    document.getElementById("adminExportCsvBtn").addEventListener("click", exportCsv);
+    document.getElementById("adminSearch").addEventListener("input", debounce(renderAdminTable, 200));
+
+    window.addEventListener("hashchange", handleHashChange);
+    handleHashChange();
+
+    // Cache éventuel puis chargement API
+    const cached = loadCache();
+    if (cached) {
+      state.products = cached.products;
+      applyFiltersAndRender();
+    }
+    loadProducts(true);
+
+    if (isAdminLogged()) {
+      setAdminLogged(true);
+      loadAdminProducts();
+    }
+  }
+
+  document.addEventListener("DOMContentLoaded", init);
+</script>
+</body>
+</html>
